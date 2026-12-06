@@ -12,7 +12,7 @@ The original mark is a folded timeline. Two slanted bands suggest time that can 
 - `wordmark-reversed.svg` has white lettering for dark backgrounds.
 - `../icon.svg` is the matching favicon.
 - `icon-192.png`, `icon-512.png` and `apple-touch-icon.png` are browser-rendered app icons.
-- `../marketplace/images` contains five 1600 by 900 marketplace compositions made with actual product screenshots.
+- `../docs/screenshots` contains product screenshots.
 
 Keep at least one band-height of empty space around the logo. Do not stretch the mark, add shadows to it, recolor individual bands or use it as a status indicator. Minimum wordmark width is 140 pixels. Use the square mark below that size. Every logo image needs a useful accessible name unless the parent link already supplies one.
 
