@@ -16,11 +16,11 @@
   <a href="./docs/usage.md">User guide</a>
 </p>
 
-![TempoFold workshop planner: an agenda beside an overtime timer. Actual app screens with a synthetic workshop.](./marketplace/images/01-cover.jpg)
+![TempoFold workshop planner: an agenda beside a facilitator timer.](./docs/screenshots/planner.jpg)
 
 **TempoFold is a small workshop planner and facilitator timer for one device.** Set durations, minimums and protected blocks, then preview exact cuts to future flexible blocks before applying them. No block changes without your approval.
 
-Original software by [Arya Rashid](https://github.com/aryarashid), built with AI assistance. **Free MIT source, no account, no backend and no npm runtime dependencies.** Workshop data stays in your browser; there are no analytics or cloud uploads. All examples and screenshots use synthetic content.
+Original software by [Arya Rashid](https://github.com/aryarashid). **Free MIT source, no account, no backend and no npm runtime dependencies.** Workshop data stays in your browser; there are no analytics or cloud uploads.
 
 ## What you can do
 
@@ -67,22 +67,15 @@ These are fictional starting points, not tested facilitation methods or customer
 
 ## Screenshots
 
-Actual app screens appear in each composition below. Click an image to inspect it at full size. All agenda content is synthetic.
+Click an image to inspect it at full size.
 
-| Plan and protect | Preview exact cuts |
+| Planner and timer | Preview exact cuts |
 | --- | --- |
-| [![Block editor with duration, minimum, protected setting and facilitator notes.](./marketplace/images/03-planning.jpg)](./marketplace/images/03-planning.jpg) | [![Seven-minute recovery preview: five minutes from Explore possibilities and two from Take a breath.](./marketplace/images/02-recovery.jpg)](./marketplace/images/02-recovery.jpg) |
-| **Run a timed session** | **Print a run sheet** |
-| [![Facilitator timer showing overtime, pause and next-block controls, target finish and projected finish.](./marketplace/images/04-timer.jpg)](./marketplace/images/04-timer.jpg) | [![Printable six-block workshop agenda with planning times, notes, minimums and protected status.](./marketplace/images/05-run-sheet.jpg)](./marketplace/images/05-run-sheet.jpg) |
+| [![TempoFold workshop planner with protected and flexible blocks and facilitator timer.](./docs/screenshots/planner.jpg)](./docs/screenshots/planner.jpg) | [![Seven-minute recovery preview showing proposed cuts to future flexible blocks.](./docs/screenshots/recovery.jpg)](./docs/screenshots/recovery.jpg) |
+| **Print a run sheet** | **Mobile and offline views** |
+| [![Printable six-block workshop agenda with planning times, notes, minimums and protected status.](./docs/screenshots/print.jpg)](./docs/screenshots/print.jpg) | [![TempoFold offline status and mobile layout.](./docs/screenshots/offline.jpg)](./docs/screenshots/offline.jpg) |
 
-<details>
-<summary>View the full planner screenshot</summary>
-
-![TempoFold planner with a six-block 60-minute workshop, protected and flexible labels, import/export/print controls and a ready facilitator timer.](./marketplace/source-captures/planner.jpg)
-
-</details>
-
-[Browse all nine product and social images](https://aryarashid.github.io/tempofold/marketplace/) · [View the brand kit](./brand/README.md) · [Download the complete promotional kit](https://github.com/aryarashid/tempofold/releases/download/marketing-kit-v1/tempofold-promotional-kit-v1.zip)
+[View the brand kit](./brand/README.md)
 
 ## Privacy and practical limits
 
@@ -94,7 +87,7 @@ The timer uses the device clock. Running time includes device sleep; pause stops
 
 Imports allow 1–100 blocks, up to 24 hours total, four hours per block and 512 KB of UTF-8 JSON. Invalid imports leave current work untouched. [Read the full behavior and limits](./docs/usage.md).
 
-Keyboard users can reach actions with Tab and activate buttons with Enter or Space; Escape closes dialogs. Status labels supplement color, and the timer does not announce every second. Mobile and keyboard checks are documented in [verification](./docs/verification.md); no independent assistive-technology audit is claimed.
+Keyboard users can reach actions with Tab and activate buttons with Enter or Space; Escape closes dialogs. Status labels supplement color, and the timer does not announce every second.
 
 ## Develop and contribute
 
@@ -102,7 +95,7 @@ Keyboard users can reach actions with Tab and activate buttons with Enter or Spa
 npm run check
 ```
 
-This runs JavaScript syntax checks and the focused Node test suite. It does not install a browser or run a build. The [verification record](./docs/verification.md) separates automated checks from browser, mobile, print and offline checks.
+This runs JavaScript syntax checks and the focused Node test suite. It does not install a browser or run a build.
 
 Start with the [contribution guide](./CONTRIBUTING.md), [architecture and deployment notes](./docs/architecture.md), or [user guide](./docs/usage.md). The app is plain HTML, CSS and JavaScript; `src/core.js` holds validation, timing and recovery logic, while `src/app.js` connects it to the browser.
 
@@ -118,4 +111,4 @@ The focus is transparent, constrained recovery in a small browser app. Demand ev
 
 Original source, examples and artwork use the [MIT license](./LICENSE). You can use, modify, distribute and sell copies subject to its notice requirements. **No purchase is required to use this repository or the hosted planner.** The separately listed [Zero to Hundred offer](https://zerotohundred.ai/listings/tempofold-sbp9lh) is priced at $10 and has its own transaction terms; it is not required for access to the MIT source.
 
-The bundled Hanken Grotesk font and outlined wordmark lettering retain **SIL Open Font License 1.1**. Keep [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) and the [font license](./assets/fonts/OFL.txt) with redistributed files. There are no npm runtime dependencies or copied templates. Optional promotional authoring tools are documented separately in the [promotional kit](./marketplace/README.md).
+The bundled Hanken Grotesk font and outlined wordmark lettering retain **SIL Open Font License 1.1**. Keep [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) and the [font license](./assets/fonts/OFL.txt) with redistributed files. There are no npm runtime dependencies or copied templates.

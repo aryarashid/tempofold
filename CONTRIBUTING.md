@@ -23,7 +23,7 @@ Open http://127.0.0.1:4173. The [README](./README.md#quickstart) has the complet
 | `examples/` | Portable synthetic agendas |
 | `sw.js` | Versioned offline app cache |
 | `docs/` | Usage, architecture, design and verification records |
-| `brand/` and `marketplace/` | Original identity, actual product screenshots and promotional source |
+| `brand/` | Original identity assets and brand guide |
 
 ## Check a change
 
